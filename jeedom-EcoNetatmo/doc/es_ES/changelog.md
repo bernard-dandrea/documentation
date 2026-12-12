@@ -1,5 +1,9 @@
 # Registro de cambios del complemento EcoNetatmo
 
+# 12/12/2026
+
+- Se ha corregido un error que impedía las actualizaciones (gracias a kvb14)
+
 # 22/11/2026
 
 - traducción del complemento y de la documentación a en_US, es_ES, de_DE, it_IT, pt_PT

@@ -1,5 +1,9 @@
 # EcoNetatmo plugin changelog
 
+# 12/12/2026
+
+- Fixed a bug that was blocking updates (thanks to kvb14)
+
 # 22/11/2026
 
 - Translation of the plugin and documentation into en_US, es_ES, de_DE, it_IT, pt_PT

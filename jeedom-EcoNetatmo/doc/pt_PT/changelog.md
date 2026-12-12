@@ -1,5 +1,9 @@
 # Registo de alterações do plugin EcoNetatmo
 
+# 12/12/2026
+
+- Correção de um erro que impedia as atualizações (obrigado ao kvb14)
+
 # 22/11/2026
 
 - tradução do plugin e da documentação para en_US, es_ES, de_DE, it_IT, pt_PT
