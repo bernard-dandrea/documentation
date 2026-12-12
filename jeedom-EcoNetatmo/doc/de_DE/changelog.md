@@ -1,5 +1,9 @@
 # Änderungsprotokoll des EcoNetatmo-Plugins
 
+# 12/12/2026
+
+- Behebung eines Fehlers, der Updates blockierte (Danke an kvb14)
+
 # 22/11/2026
 
 - Übersetzung des Plugins und der Dokumentation in en_US, es_ES, de_DE, it_IT, pt_PT

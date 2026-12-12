@@ -28,6 +28,7 @@
     "Configuration des équipements": "Device Setup",
     "Configuration du plugin": "Plugin Configuration",
     "Correction addresses internet de Netamo (remplacer .net par .com): il faudra certainement regénérer les tokens pour rétablir la communication": "Correction to Netamo's web addresses (replace .net with .com): You will likely need to regenerate the tokens to restore communication",
+    "Correction d'une erreur qui bloquait les mises à jour (merci à kvb14)": "Fixed a bug that was blocking updates (thanks to kvb14)",
     "Correction pour supprimer warning PHP lors de la synchronisation": "Fix to remove PHP warning during synchronization",
     "Correction problème en PHP8 lors du renouvellement des tokens": "Fixed an issue in PHP 8 related to token renewal",
     "Déplacement de la documentation dans un repository github séparé afin de pouvoir mettre à jour la documentation sans générer un update du plugin": "Moved the documentation to a separate GitHub repository so that the documentation can be updated without triggering a plugin update",
