@@ -105,6 +105,7 @@
     "Indiquer si les enregistrements dans history et historyArch doivent être supprimés dans le cas où la commande concernée n'existe pas": "Specificare se le voci presenti in history e historyArch devono essere eliminate nel caso in cui il comando in questione non esista",
     "Initial load": "Caricamento iniziale",
     "Installer le Plugin archiplus": "Installare il plugin archiplus",
+    "Intégration du paramètre d'archivage historyRetentionMode (apparu avec la version jeedom 4.7)": "Integrazione del parametro di archiviazione historyRetentionMode (introdotto con la versione Jeedom 4.7)",
     "Jeedom n'ayant pas de plan d'évolution de la gestion de l'historique, le plugin ne devrait pas nécessiter de refonte dans un avenir proche.": "Poiché Jeedom non ha in programma di sviluppare ulteriormente la gestione della cronologia, il plugin non dovrebbe richiedere una revisione nel prossimo futuro.",
     "Jeedom permet d'éviter les doublons dans la table history avec l'option \"Répéter les valeurs identiques\" qui est désactivée par défaut.": "Jeedom consente di evitare i duplicati nella tabella \"history\" grazie all'opzione \"Ripeti i valori identici\", che è disattivata per impostazione predefinita.",
     "KLV (Keep Last Value)": "KLV (Keep Last Value)",
